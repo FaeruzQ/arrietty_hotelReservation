@@ -1,0 +1,468 @@
+/* HomeScreen */
+
+body{
+    background-color: #FFFFFF ;
+}
+
+.navbar-nav .nav-link:hover {
+    text-decoration: underline; /* Menambah underline saat hover */
+    color: #57401c;
+}
+
+.navbar{
+    background: #E5DDCE ;
+}
+
+.navbar-brand{
+    font-family:'Kotta one', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    .kotta-one-regular {
+        font-family: "Kotta One", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    h2{
+        color: #57401c;
+    }
+    
+}
+
+navbar-toggler-icon{
+    display: block;
+}
+
+.book-btn {
+    border: 1px solid #57401c; /* Warna border */
+    color: #57401c; /* Warna teks */
+    background-color: transparent; /* Warna latar belakang */
+    padding: 0.375rem 0.75rem; /* Ukuran padding */
+    font-size: 1rem; /* Ukuran teks */
+    line-height: 1.5; /* Jarak antar baris */
+    border-radius: 0.25rem; /* Radius sudut */
+    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out,
+        box-shadow 0.15s ease-in-out; /* Transisi hover */
+}
+
+.book-btn:hover {
+    color: #fff; /* Warna teks saat hover */
+    background-color: #57401c; /* Warna latar belakang saat hover */
+    border-color: #57401c; /* Warna border saat hover */
+}
+
+.bg-img{
+    height: 100vh;
+    width: 100vw;
+    object-fit: cover;
+}
+
+.dropdown:hover .dropdown-menu{
+    display: block;
+}
+
+
+.rooms h2{
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    margin: auto;
+    padding: 60px;
+    padding-bottom: 20px;
+    line-height: 30px;
+}
+
+.rooms p{
+    font-size: 16px;
+}
+
+@media (max-width: 767px) {
+    .text {
+        flex: 1;
+    }
+    
+    .checkin{
+        margin-left: 30px;
+    }
+
+    .book-btn{
+        margin-left: 20px;
+    }
+
+    .checkout{
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+    .about h1, p{
+        margin-top: 60px;
+        margin-left: 20px;
+        margin-right: 20px;
+        text-align: center;
+    }
+}
+
+.container h5 {
+    font-family: "Kotta One", serif;
+    font-weight: bold;
+    text-align: left;
+    padding-top: 5px;
+    margin-left: 10px;
+}
+
+.container p {
+    text-align: left;
+    margin-left: 10px;
+    font-size: 13px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    margin: 10px;
+    align-items: center;
+    grid-gap: 30px;
+    overflow: auto;
+    margin-bottom: 60px;
+}
+
+.grid > article {
+    text-align: left;
+    background: #E5DDCE;
+    width: 300px;
+    overflow: hidden;
+    position: relative;
+}
+
+.grid > article .img-container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+}
+
+.grid > article img {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+    transition: transform 0.8s ease;
+}
+
+.grid > article .img-container:hover img {
+    transform: scale(1.1);
+}
+
+.grid > article .view-details {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background-color: #332205;
+    color: #E5DDCE;
+    padding: 5px 10px;
+    font-size: 13px;
+    opacity: 0;
+    transform: translateX(-100%);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.grid > article .img-container:hover .view-details {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.grid > article .view-details:hover {
+    background-color: #e5ddce;
+    color: #332205;
+}
+
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/*---------------------
+  About US
+-----------------------*/
+.spad {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.section-title span {
+    font-size: 20px;
+    color: #57401c;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+
+}
+
+.section-title h2 {
+    font-family:'Times New Roman', Times, serif;
+    font-size: 44px;
+    color: #19191a;
+    line-height: 45px;
+    margin-top: 10px;
+}
+
+.about-text {
+    text-align: center;
+	padding: 10px;
+    flex: 1;
+}
+
+.about-text p {
+    font-size: 16px;
+	color: #000000;
+	font-weight: 500;
+    margin: 20px;
+}
+.about-text p.f-para {
+	margin-bottom: 10px;
+    text-align: center;
+}
+.about-text p.s-para {
+	margin-bottom: 35px;
+    text-align: center;
+}
+
+.about-pic img {
+	width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 50px;
+}
+
+.service.top {
+    width: 1000px;
+    border : 10px double #57401c;
+    border-radius: 30px;
+    background-color: #ffffff;
+    padding: 50px 0;
+    margin-bottom: 100px
+}
+  
+.container {
+    max-width: 700px;
+    padding: 0 15px;
+    justify-content: center;
+}
+  
+.heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+  
+.heading h2 {
+    text-align: center; 
+    margin-bottom: 30px; 
+}
+  
+.heading p {
+    font-size: 1rem;
+    color: #777;
+    text-align: center;
+    padding-bottom: 20px;
+}
+  
+.content {
+    display: flex;
+    justify-content: center;
+}
+  
+.left.grid2 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+  
+.box {
+    background-color: #e5ddce;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+  
+.text {
+    text-align: center;
+}
+  
+.text i {
+    font-size: 2.5rem;
+    color: #ffbb00;
+}
+  
+.text h3 {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.box {
+    background-color: #fff; 
+    transition: background-color 0.3s ease, color 0.3s ease; 
+}
+  
+.box .text i {
+    font-size: 2.5rem;
+    color: #57401c; 
+}
+  
+.box:hover {
+    background-color: #57401c; 
+}
+
+.box:hover .text i {
+    color:#e5ddce; 
+}
+
+.box:hover .text h3{
+    color:#e5ddce; 
+}
+
+/*---------------------
+  footer section
+-----------------------*/
+
+.footer-logo {
+    display: block;
+    max-width: 80%;  /* Membuat logo responsif */
+    height: 80%;
+}
+
+.footer-body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.footer {
+    background-color: #2b2a21;
+    color: #bbb;
+    padding: 20px 0;
+    position: relative;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+    align-items: flex-end;  /* Menyelaraskan elemen ke bawah */
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+    margin: 20px;
+}
+
+.contact-info {
+    background-color: #444131;
+    padding: 20px;
+}
+
+.footer-title {
+    color: #d4af37;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #d4af37;
+    display: inline-block;
+    width: 25px; /*garis horizontal*/
+}
+
+.contact-info p{
+    text-align: left;
+    margin: 10px 0;
+}
+
+.useful-links ul,
+.newsletter p{
+    text-align: left;
+    margin: 10px 0;
+}
+.newsletter form {
+    margin: 0;
+    text-align: left;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.footer-social a {
+    color: #bbb;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.footer-social a:hover {
+    color: #d4af37;
+}
+
+.useful-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.useful-links ul li {
+    margin: 10px 0;
+}
+
+.useful-links ul li a {
+    color: #bbb;
+    text-decoration: none;
+}
+
+.useful-links ul li a:hover {
+    color: #d4af37;
+}
+
+.gallery-images {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.gallery-images img {
+    width: 48%;
+    margin: 1%;
+}
+
+.newsletter form {
+    display: flex;
+    flex-direction: column;
+}
+
+.newsletter input {
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+.newsletter button {
+    padding: 10px;
+    background-color: #d4af37;
+    border: none;
+    border-radius: 5px;
+    color: #222;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: #b58e2e;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 20px;
+    background-color: #423b2f;
+    color: #bbb;
+}
+

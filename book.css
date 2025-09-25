@@ -1,0 +1,412 @@
+.navbar-nav .nav-link:hover {
+    text-decoration: underline; /* Menambah underline saat hover */
+    color: #57401c;
+}
+
+.navbar {
+    background: #E5DDCE;
+    border-bottom: 1px solid #57401c;
+}
+
+.navbar-brand {
+    font-family: 'Kotta One', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.navbar-brand h2 {
+    color: #57401c;
+}
+
+/**stepper**/
+.stepper {
+    display: flex;
+    justify-content: space-between;
+    margin: 20px 0;
+    padding: 50px;
+    counter-reset: step;
+}
+.stepper li {
+    list-style: none;
+    position: relative;
+    text-align: center;
+    flex: 1;
+    font-size: 14px;
+    color: #999;
+}
+.stepper li::before {
+    counter-increment: step;
+    content: counter(step);
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    border: 2px solid #999;
+    display: block;
+    text-align: center;
+    margin: 0 auto 10px auto;
+    border-radius: 50%;
+    background-color: #fff;
+}
+.stepper li::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background-color: #999;
+    top: 15px;
+    left: -50%;
+    z-index: -1;
+}
+.stepper li:first-child::after {
+    content: none;
+}
+.stepper li.active {
+    color: #000000;
+}
+.stepper li.active::before {
+    border-color: #000000;
+}
+.stepper li.active + li::after {
+    background-color: #000000;
+}
+
+/*booking*/
+.booking-form {
+	background: #E5DDCE;
+	padding: 44px 40px 50px 40px;
+	border-radius: 10px;
+    margin: 25px 100px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+}
+.booking-form h3 {
+	color: #19191a;
+	margin-bottom: 36px;
+}
+.booking-form form .check-date {
+	position: relative;
+	margin-bottom: 15px;
+}
+.booking-form form .check-date label {
+	font-size: 14px;
+	color: #707079;
+	display: block;
+	margin-bottom: 10px;
+}
+.booking-form form .check-date input {
+	width: 100%;
+	height: 50px;
+	border: 1px solid #ebebeb;
+	border-radius: 2px;
+	font-size: 16px;
+	color: #19191a;
+	text-transform: uppercase;
+	font-weight: 500;
+	padding-left: 20px;
+}
+.booking-form form .check-date i {
+	color: #dfa974;
+	position: absolute;
+	right: 18px;
+	bottom: 17px;
+}
+.booking-form form .select-option {
+	margin-bottom: 15px;
+}
+.booking-form form .select-option label {
+	font-size: 14px;
+	color: #707079;
+	display: block;
+	margin-bottom: 10px;
+}
+.booking-form form .select-option .nice-select {
+	border-radius: 2px;
+	border: 1px solid #ebebeb;
+	height: 50px;
+	line-height: 50px;
+	outline: none;
+	padding-left: 20px;
+	width: 100%;
+	float: none;
+}
+.booking-form form .select-option .nice-select:after {
+	border-bottom: 2px solid #dfa974;
+	border-right: 2px solid #dfa974;
+	height: 10px;
+	margin-top: 0;
+	right: 20px;
+	width: 10px;
+	top: 36%;
+}
+.booking-form form .select-option .nice-select span {
+	font-size: 16px;
+	color: #19191a;
+	text-transform: uppercase;
+	font-weight: 500;
+}
+.booking-form form .select-option .nice-select .list {
+	margin-top: 0;
+	width: 100%;
+}
+.booking-form form button {
+	display: block;
+	font-size: 14px;
+	text-transform: uppercase;
+	border: 1px solid #57401c;
+	border-radius: 2px;
+	color: #57401c;
+	font-weight: 500;
+	background: transparent;
+	width: 100%;
+	height: 46px;
+	margin-top: 30px;
+}
+
+.booking-form form button:hover {
+    color: #fff; /* Warna teks saat hover */
+    background-color: #57401c; /* Warna latar belakang saat hover */
+    border-color: #57401c; /* Warna border saat hover */
+}
+
+.booking-form form .select-option select {
+    width: 100%;
+    height: 50px;
+    border: 1px solid #ebebeb;
+    border-radius: 2px;
+    font-size: 16px;
+    color: #19191a;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding-left: 20px;
+    -webkit-appearance: none; /* Hapus gaya default browser */
+    -moz-appearance: none; /* Hapus gaya default browser */
+    appearance: none; /* Hapus gaya default browser */
+    background: url('data:image/svg+xml;utf8,<svg fill="%2319191a" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6"><path d="M6 6l6-6H0z"/></svg>') no-repeat; /* Tambahkan ikon panah */
+    background-position-x: calc(100% - 10px);
+    background-position-y: center;
+    background-size: 10px;
+    background-color: #fff; /* Warna latar belakang putih */
+}
+
+
+.booking-form form .select-option select:hover {
+    border-color: #dfa974;
+}
+
+.booking-form form .select-option select option {
+    background-color: #fff;
+    color: #19191a;
+    font-weight: 500;
+}
+
+
+/** SELECT ROOM**/
+.room-selection{
+    margin: 25px auto;
+    background-color: #ffffff;
+    display: flex;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.image img {
+    margin-left: -15px;
+    width: 100%;
+    height: 100%;
+}
+
+.details {
+    padding: 15px;
+    flex: 1;
+}
+
+.details h1 {
+    margin-bottom: 20px;
+}
+
+.details p {
+    font-size: small;
+    margin: 10px 0;
+}
+
+.price {
+    margin: 10px 0;
+    font-size:larger;
+    color: #333;
+    text-align: end;
+}
+
+.book-button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: #57401c;
+    background-color: #E5DDCE;
+    border: 1px solid #57401c;
+    cursor: pointer;
+    margin-bottom: 20px;
+    margin-left: 500px;
+}
+
+.book-button button:hover{
+    color: #fff; /* Warna teks saat hover */
+    background-color: #57401c; /* Warna latar belakang saat hover */
+    border-color: #57401c;
+}
+
+.icons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    padding-right: 20px;
+}
+
+.icon {
+    flex: 4 2 100%;
+    margin: 5px;
+}
+
+.icon i {
+    font-size:medium;
+    margin-bottom: 10px;
+    margin-right: 25px;
+    color: #555;
+}
+
+.icon p {
+    margin: 5px;
+    font-size: xx-small;
+    color: #555;
+
+}
+
+/** detail booking **/
+.guest-container{
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #E5DDCE;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.selected-room-info {
+    text-align: center;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.selected-room-info h3 {
+    color: #57401c;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.selected-room-info p {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.book-button[disabled] {
+    color: #ccc; /* Warna teks abu-abu */
+    background-color: #f2f2f2; /* Warna latar belakang abu-abu */
+    border-color: #ccc; /* Warna border abu-abu */
+    cursor: not-allowed; /* Kursor tidak aktif */
+}
+
+
+.guest-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+    color: #333;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.guest-btn {
+    display: block;
+    width: calc(100% - 20px);
+    margin: 20px 10px 0 10px;
+    padding: 10px 0;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.guest-btn:hover {
+    background-color: #444;
+}
+
+/* Payment */
+.payment-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #E5DDCE;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.selected-payment-info {
+    text-align: center;
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+.selected-payment-info h4 {
+    color: #57401c;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+/* Confirmation */
+.confirmation-container{
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #E5DDCE;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.confirm-tittle{
+    margin-bottom: 40px;
+    color: rgb(8, 175, 8);
+}
+
+.selected-confirmation {
+    text-align: center;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+

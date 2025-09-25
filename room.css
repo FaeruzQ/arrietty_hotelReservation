@@ -1,0 +1,260 @@
+/*---------------------
+  Room Section
+-----------------------*/
+.navbar{
+    background: #E5DDCE ;
+}
+
+.navbar-brand{
+    font-family:'Kotta one', 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    .kotta-one-regular {
+        font-family: "Kotta One", serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+    h2{
+        color: #57401c;
+    }
+    
+}
+
+navbar-toggler-icon{
+    display: block;
+}
+
+
+.room-details-section {
+    padding: 60px 0;
+    padding-top: 100px;
+}
+
+.room-details-item {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.room-details-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.rd-text {
+    padding: 20px 0;
+}
+
+.rd-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.rd-title h3 {
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0;
+    font-family:'Kotta One';}
+
+.rdt-right {
+    display: flex;
+    align-items: center;
+}
+
+.rdt-right .rating i {
+    color: #f9c536;
+    margin-right: 2px;
+}
+
+.rdt-right a {
+    background-color: #dfa974;
+    color: #fff;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.rd-text h2 {
+    font-size: 30px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.rd-text h2 span {
+    font-size: 18px;
+    color: #888;
+}
+
+table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+table td {
+    padding: 10px 0;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.r-o {
+    font-weight: 700;
+    color: #333;
+    
+}
+
+.f-para {
+    margin-bottom: 20px;
+}
+
+.rd-reviews {
+    margin-top: 30px;
+}
+
+.rd-reviews h4 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.review-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.review-item .ri-pic {
+    margin-right: 15px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.review-item .ri-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-item .ri-text {
+    flex: 1;
+}
+
+.review-item .ri-text span {
+    display: block;
+    font-size: 14px;
+    color: #f9c536;
+}
+
+.review-item .ri-text h5 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+    font-family:'Kotta One';
+}
+
+
+.review-item .review-header{
+    flex-grow: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review-item .rating {
+    display: inline-block;
+    margin-right: 10px;
+    font-size: 15px;
+    color: #f9c536;
+}
+
+.review-item .review.date{
+    font-size: 16px;
+}
+.review-add {
+    margin-top: 30px;
+}
+
+.review-add .your-rating {
+    display: flex;
+    align-items: center;
+}
+.review-add .your-rating h4{
+    margin-right: 10px;
+}
+
+.review-add .your-rating i {
+    color: black; /* Warna default bintang */
+    cursor: pointer;
+}
+
+.review-add .your-rating i.active {
+    color: #f9c536;; /* Warna saat bintang aktif */
+}
+
+.ra-form .row {
+    margin: 0 -15px;
+}
+
+.ra-form .row > div {
+    padding: 0 15px;
+    margin-bottom: 20px;
+}
+
+.ra-form input, .ra-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e6e6e6;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+}
+
+.ra-form input {
+    height: 50px;
+}
+
+.ra-form textarea {
+    height: 150px;
+    resize: none;
+}
+
+.ra-form button {
+    background-color: #dfa974;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+.services {
+    margin-top: 30px;
+}
+
+.service-list {
+    list-style: none;
+    padding: 0;
+}
+
+.service-list li {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.service-list li i {
+    margin-right: 10px;
+}
+
+.rooms h1{
+    margin-top: 100px;
+    margin-left: 70px;
+    margin-right: 70px;
+    text-align: center;
+}
+.our_rooms p{
+    text-align: center;
+}
